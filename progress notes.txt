@@ -1,5 +1,0 @@
-#Progres 16 November 2026
-- Menentukan tema dan topik bahasan (fix)
-- Menyusun outline laporan
-- Pembagian tugas anggota kelompok
-- Menyusun kata pengantar dan bab 1
