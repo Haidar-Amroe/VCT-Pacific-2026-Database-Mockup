@@ -8,6 +8,10 @@ Data awal dan hasil simulasi disediakan untuk keperluan pembelajaran dan demonst
 
 ~~~text
 .
+├── Draf 2 laporan.docx
+├── Draf Laporan Basdat.docx
+├── Draf Sementara Kelompok 6.pdf
+├── Draf1 Kelompok 6.pdf
 ├── README.md
 └── sql/
     ├── 01_ddl.sql
